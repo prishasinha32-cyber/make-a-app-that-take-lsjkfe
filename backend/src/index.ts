@@ -1,18 +1,31 @@
 import { createApplication } from "@specific-dev/framework";
-import * as schema from './db/schema/schema.js';
+import * as appSchema from './db/schema/schema.js';
+import * as authSchema from './db/schema/auth-schema.js';
+import { registerProfileRoutes } from './routes/profiles.js';
+import { registerQuestionRoutes } from './routes/questions.js';
+import { registerTimetableRoutes } from './routes/timetable.js';
+import { registerWeakTopicRoutes } from './routes/weakTopics.js';
+import { registerPracticeRoutes } from './routes/practice.js';
+import { registerChallengeRoutes } from './routes/challenges.js';
+import { registerVoiceCheckRoutes } from './routes/voiceCheck.js';
+import { registerStatsRoutes } from './routes/stats.js';
 
-// Import route registration functions
-// import { registerUserRoutes } from './routes/users.js';
+const schema = { ...appSchema, ...authSchema };
 
-// Create application with schema for full database type support
 export const app = await createApplication(schema);
-
-// Export App type for use in route files
 export type App = typeof app;
 
-// Register routes - add your route modules here
-// IMPORTANT: Always use registration functions to avoid circular dependency issues
-// registerUserRoutes(app);
+app.withAuth();
+
+// Register all route modules
+registerProfileRoutes(app);
+registerQuestionRoutes(app);
+registerTimetableRoutes(app);
+registerWeakTopicRoutes(app);
+registerPracticeRoutes(app);
+registerChallengeRoutes(app);
+registerVoiceCheckRoutes(app);
+registerStatsRoutes(app);
 
 await app.run();
-app.logger.info('Application running');
+app.logger.info('StudyAI application running');
