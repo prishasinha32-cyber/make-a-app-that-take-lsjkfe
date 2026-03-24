@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "BrainSpark AI",
+    "slug": "brainspark-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/1000010368.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/images/1000010368.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.placeholder.app",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/1000010368.png",
+        "backgroundColor": "#000000"
+      },
+      "package": "com.placeholder.app"
+    },
+    "web": {
+      "favicon": "./assets/images/final_quest_240x240.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-router",
+      "expo-web-browser",
+      "expo-secure-store"
+    ],
+    "scheme": "brainsparkai",
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "backendUrl": "https://q7qe936n5fzageq8jnvmqug5cbuxhwjg.app.specular.dev"
+    }
+  }
+}
