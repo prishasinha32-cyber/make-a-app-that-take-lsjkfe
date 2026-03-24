@@ -4,10 +4,10 @@
     "slug": "brainspark-ai",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/app-icon-bak.png",
+    "icon": "./assets/images/1000010368.png",
     "userInterfaceStyle": "automatic",
     "splash": {
-      "image": "./assets/images/app-icon-bak.png",
+      "image": "./assets/images/1000010368.png",
       "resizeMode": "contain",
       "backgroundColor": "#000000"
     },
@@ -20,7 +20,7 @@
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/images/app-icon-bak.png",
+        "foregroundImage": "./assets/images/1000010368.png",
         "backgroundColor": "#000000"
       },
       "package": "com.placeholder.app"
